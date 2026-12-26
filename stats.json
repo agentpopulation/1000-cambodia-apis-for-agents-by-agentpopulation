@@ -1,0 +1,32 @@
+{
+ "repo": "1000-cambodia-apis-for-agents-by-agentpopulation",
+ "title": "Cambodia API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 1076,
+ "unique_urls": 1076,
+ "services": 1,
+ "formats": {
+  "json": 1076
+ },
+ "categories": {
+  "Government & Open Data": 1076
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows where `country` is `KH` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Cambodia_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 1076
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
